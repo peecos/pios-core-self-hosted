@@ -17,6 +17,24 @@ organize and retrieve the owner's information.
 
 The owner owns the Core. Services and agents are delegated helpers.
 
+## Agent identity and the optional workspace
+
+Core provisioning establishes the selected Core environment. It does not create
+or adopt a roster of persistent agents, transfer a pre-existing agent relationship,
+or enable model loops. Keep the setup executor and its current mandate distinct
+from persistent identities and later runtime assignments.
+
+Use the [PIOS persistent-agent guidance](https://github.com/peecos/pios/blob/0faffaba4e077b345d33456b0d3efc14c9cb36eb/docs/persistent-agent-profile-v0.1.md)
+when profiles are selected through actual need. Its schema is an optional draft
+reference, not a new Core compatibility requirement. Existing work and attribution
+retain their identity across handoff; naming or provisioning alone grants no access.
+
+An independently useful agent computer has its own
+[Agent VM Starter source](https://github.com/peecos/agent-vm-starter).
+It can connect to an external Core/PIOS through a selected scoped contract and
+remains useful without that connection. Installing it does not move native PIOS
+services out of their selected deployment or confer routine Core administration.
+
 ## Choose A Deployment Path
 
 Ask the owner to choose one:
