@@ -1,0 +1,56 @@
+[
+  {
+    "repo": "agent-vm-starter",
+    "name": "Staff in a Box",
+    "technical_name": "Agent VM Starter",
+    "kind": "Independent agent workspace",
+    "site_url": "https://peecos.github.io/agent-vm-starter/",
+    "description": "Give your AI agents a workspace of their own, with the tools, access and continuity to carry useful work forward.",
+    "source_url": "https://github.com/peecos/agent-vm-starter"
+  },
+  {
+    "repo": "pios",
+    "name": "PIOS",
+    "technical_name": "Personal Information Operating System",
+    "kind": "The shared framework",
+    "site_url": "https://peecos.github.io/pios/",
+    "description": "An open framework for preserving personal information, connecting its meaning and governing how agents and applications use it.",
+    "source_url": "https://github.com/peecos/pios"
+  },
+  {
+    "repo": "pios-solo-liquid",
+    "name": "PIOS Solo Liquid",
+    "technical_name": "PIOS Solo Liquid",
+    "kind": "PIOS that grows through use",
+    "site_url": "https://peecos.github.io/pios-solo-liquid/",
+    "description": "Begin with an owner-controlled environment and a capable native Builder. Let useful capabilities take shape through intelligence, Skills and software.",
+    "source_url": "https://github.com/peecos/pios-solo-liquid"
+  },
+  {
+    "repo": "agent-vm-pios-solo-liquid",
+    "name": "Agent VM + PIOS Solo Liquid",
+    "technical_name": "Agent VM + PIOS Solo Liquid",
+    "kind": "One optional host, two clear responsibilities",
+    "site_url": "https://peecos.github.io/agent-vm-pios-solo-liquid/",
+    "description": "Compose the complete independent agent workspace and PIOS Solo Liquid on one VM, with separate settings, authority and recovery.",
+    "source_url": "https://github.com/peecos/agent-vm-pios-solo-liquid"
+  },
+  {
+    "repo": "pios-core-self-hosted",
+    "name": "PIOS Core Self-Hosted",
+    "technical_name": "PIOS Core Self-Hosted",
+    "kind": "The signed local Starter path",
+    "site_url": "https://peecos.github.io/pios-core-self-hosted/",
+    "description": "A signed, data-empty arm64 QEMU Starter and documented setup path for owner-controlled Core infrastructure.",
+    "source_url": "https://github.com/peecos/pios-core-self-hosted"
+  },
+  {
+    "repo": "pios-core-aws-template",
+    "name": "PIOS Core on AWS",
+    "technical_name": "PIOS Core Managed AWS Template",
+    "kind": "One-owner infrastructure in your AWS environment",
+    "site_url": "https://peecos.github.io/pios-core-aws-template/",
+    "description": "Use public templates, manifests and gated runbooks to plan and create a one-owner PIOS Core in your own AWS environment.",
+    "source_url": "https://github.com/peecos/pios-core-aws-template"
+  }
+]

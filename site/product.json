@@ -1,0 +1,103 @@
+{
+  "repo": "pios-core-self-hosted",
+  "name": "PIOS Core Self-Hosted",
+  "technical_name": "PIOS Core Self-Hosted",
+  "kind": "The signed local Starter path",
+  "headline": "A Core foundation\nyou can verify.",
+  "lead": "Inspect a neutral Starter before making it yours.",
+  "description": "A signed, data-empty arm64 QEMU Starter and documented setup path for owner-controlled Core infrastructure.",
+  "status": "PIOS Starter v0.1.0",
+  "status_detail": "Stable signed release for local arm64 QEMU. Provider-specific imports have separate readiness and support evidence.",
+  "primary_label": "View the signed release",
+  "primary_url": "https://github.com/peecos/pios-core-self-hosted/releases/tag/v0.1.0",
+  "secondary_label": "Read the setup guide",
+  "secondary_url": "https://github.com/peecos/pios-core-self-hosted/blob/main/docs/install/pios-starter-disk-image.md",
+  "purpose": "Start with something you can inspect.",
+  "purpose_body": "Verify the package, signature and documented boot behavior before owner binding or personal-data use. A neutral Starter gives an owner or delegated agent a concrete place to begin.",
+  "diagram_title": "A staged path to ownership.",
+  "diagram": [
+    [
+      "01",
+      "Verify",
+      "Check the release, signature and package."
+    ],
+    [
+      "02",
+      "Boot a neutral Starter",
+      "Inspect the local arm64 QEMU environment."
+    ],
+    [
+      "03",
+      "Bind deliberately",
+      "Choose owner configuration and later activation."
+    ]
+  ],
+  "diagram_note": "A successful neutral boot is distinct from owner binding, connected apps and personal intake.",
+  "features": [
+    [
+      "Signed release material",
+      "The release includes the arm64 package, manifests, validation result, checksums and signature."
+    ],
+    [
+      "Data-empty starting point",
+      "The published Starter contains no owner identity, personal data or private key material."
+    ],
+    [
+      "A documented local path",
+      "Local arm64 QEMU is the stable release target, with setup and verification instructions."
+    ],
+    [
+      "Owner-agent handoff",
+      "Use an explicit handoff that preserves owner authority and records what is actually ready."
+    ],
+    [
+      "Provider evidence stays visible",
+      "Check the readiness matrix and release notes before selecting a provider import path."
+    ],
+    [
+      "Open tooling",
+      "Study, adapt or independently operate the Apache-licensed setup and release tooling."
+    ]
+  ],
+  "steps": [
+    [
+      "Read the release notes",
+      "Confirm artifact architecture, included material and the declared verification boundary."
+    ],
+    [
+      "Verify before booting",
+      "Follow the checksum and signature procedure, then the local QEMU guide."
+    ],
+    [
+      "Select owner binding separately",
+      "Choose the later identity, configuration and activation steps deliberately."
+    ]
+  ],
+  "resources": [
+    [
+      "Release verification",
+      "docs/install/release-verification.md"
+    ],
+    [
+      "Local QEMU guide",
+      "docs/install/self-hosted-qemu-local-vm.md"
+    ],
+    [
+      "Provider readiness",
+      "docs/install/provider-readiness-matrix.md"
+    ]
+  ],
+  "faqs": [
+    [
+      "Is this the Staff in a Box or Liquid golden image?",
+      "No. This is the separately released Core Starter. The independent workspace and combined Liquid golden-image milestones have their own acceptance."
+    ],
+    [
+      "Does the download provide a hosted service?",
+      "The release is a neutral local Starter. Hosted accounts, public endpoints, app connections and owner data are separate from the published artifact."
+    ]
+  ],
+  "site_url": "https://peecos.github.io/pios-core-self-hosted/",
+  "source_url": "https://github.com/peecos/pios-core-self-hosted",
+  "master": null
+}
