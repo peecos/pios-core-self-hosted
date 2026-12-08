@@ -1,12 +1,16 @@
 # PIOS Core Self-Hosted
 
+[Dedicated product website](https://peecos.github.io/pios-core-self-hosted/) · [peecos umbrella](https://www.peecos.org/)
+
 This repository contains the public PIOS Core Self-Hosted VM path. It provides
 data-empty setup, packaging, validation, install, and verification materials
 only.
 
-The current signed release candidate is `v0.1.0-rc1` for `arm64` QEMU/qcow2
-images, suitable for Apple Silicon and arm64 VM proof paths. An `x86_64`
-release is not yet published.
+The current published stable Starter is [v0.1.0](https://github.com/peecos/pios-core-self-hosted/releases/tag/v0.1.0),
+released August 1, 2026, for local `arm64` QEMU/qcow2. Read its release notes for
+the current artifact and verification boundary. Older candidate/provider notes
+retain their original scope and date; provider imports have separate readiness
+evidence. An `x86_64` release is not published in that release.
 
 Start here:
 
