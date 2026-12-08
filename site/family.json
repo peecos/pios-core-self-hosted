@@ -28,7 +28,7 @@
   },
   {
     "repo": "agent-vm-pios-solo-liquid",
-    "name": "Agent VM + PIOS Solo Liquid",
+    "name": "Entourage in a Box",
     "technical_name": "Agent VM + PIOS Solo Liquid",
     "kind": "One optional host, two clear responsibilities",
     "site_url": "https://peecos.github.io/agent-vm-pios-solo-liquid/",
