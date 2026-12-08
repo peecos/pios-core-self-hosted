@@ -10,8 +10,8 @@
   "status_detail": "Stable signed release for local arm64 QEMU. Provider-specific imports have separate readiness and support evidence.",
   "primary_label": "View the signed release",
   "primary_url": "https://github.com/peecos/pios-core-self-hosted/releases/tag/v0.1.0",
-  "secondary_label": "Read the setup guide",
-  "secondary_url": "https://github.com/peecos/pios-core-self-hosted/blob/main/docs/install/pios-starter-disk-image.md",
+  "secondary_label": "Verify the stable download",
+  "secondary_url": "https://github.com/peecos/pios-core-self-hosted/blob/main/docs/install/pios-starter-v0.1.0-verification.md",
   "purpose": "Start with something you can inspect.",
   "purpose_body": "Verify the package, signature and documented boot behavior before owner binding or personal-data use. A neutral Starter gives an owner or delegated agent a concrete place to begin.",
   "diagram_title": "A staged path to ownership.",
@@ -65,8 +65,8 @@
       "Confirm artifact architecture, included material and the declared verification boundary."
     ],
     [
-      "Verify before booting",
-      "Follow the checksum and signature procedure, then the local QEMU guide."
+      "Verify and extract the stable download",
+      "Use the v0.1.0 verification guide, then inspect the signed release and packaged documentation before preparing local boot."
     ],
     [
       "Select owner binding separately",
@@ -75,12 +75,12 @@
   ],
   "resources": [
     [
-      "Release verification",
-      "docs/install/release-verification.md"
+      "Stable download verification",
+      "docs/install/pios-starter-v0.1.0-verification.md"
     ],
     [
-      "Local QEMU guide",
-      "docs/install/self-hosted-qemu-local-vm.md"
+      "Stable release notes",
+      "docs/releases/v0.1.0/RELEASE-NOTES.md"
     ],
     [
       "Provider readiness",

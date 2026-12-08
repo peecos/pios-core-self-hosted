@@ -29,10 +29,12 @@ for rel in tracked:
     target=OUT/('master.html' if rel=='index.html' else rel)
     target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(source,target)
 shutil.copytree(SITE/'assets',OUT/'product-assets')
+shutil.copy2(SITE/'LICENSE',OUT/'product-assets/LICENSE-APACHE-2.0.txt')
+shutil.copy2(SITE/'NOTICE.md',OUT/'product-assets/SITE-NOTICE.md')
 ids=Ids()
 if p['master']:ids.feed((ROOT/p['master']).read_text())
 legacy='const masterIds='+json.dumps(sorted(ids.ids))+';\n'
-legacy+='try { const id=decodeURIComponent(location.hash.slice(1)); if(id && masterIds.includes(id) && !id.startsWith("product-")) location.replace("master.html"+location.hash); } catch (_) {}\n'
+legacy+='try { const id=decodeURIComponent(location.hash.slice(1)); if(id && masterIds.includes(id) && !document.getElementById(id)) location.replace("master.html"+location.hash); } catch (_) {}\n'
 (OUT/'product-assets/legacy-fragments.js').write_text(legacy)
 v={k:esc(p[k]) for k in ['description','site_url','kind','lead','primary_url','primary_label','secondary_url','secondary_label','technical_name','status','status_detail','purpose','purpose_body','diagram_title','diagram_note','source_url']}
 v.update(title=esc(p['name']),number=str(next(i for i,x in enumerate(family,1) if x['repo']==p['repo'])).zfill(2),headline='<br>'.join(esc(s) for s in p['headline'].split('\n')))
@@ -45,6 +47,7 @@ v['faqs']=''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details
 v['family']=''.join(f'<a class="family-link" href="{esc(x["site_url"])}"><span><strong>{esc(x["name"])}</strong><small>{esc(x["kind"])}</small></span><span class="arrow" aria-hidden="true">↗</span></a>' for x in family if x['repo']!=p['repo'])
 v['docs_url']='master.html' if p['master'] else p['source_url']+'/blob/main/README.md';v['docs_label']='Technical master' if p['master'] else 'Technical documentation';v['openness_url']=p['source_url']+'/blob/main/OPENNESS.md'
 (OUT/'index.html').write_text(Template((SITE/'template.html').read_text()).substitute(v))
+(OUT/'site-licenses.html').write_text(Template((SITE/'licenses.html').read_text()).substitute(v))
 record={'repository':p['source_url'],'revision':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),'site_url':p['site_url'],'product_content_sha256':sha(SITE/'product.json'),'landing_sha256':sha(OUT/'index.html'),'canonical_master_source':p['master'],'published_master_sha256':sha(OUT/'master.html') if p['master'] else None}
 (OUT/'publication.json').write_text(json.dumps(record,indent=2)+'\n')
 (OUT/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+p['site_url']+'sitemap.xml\n')

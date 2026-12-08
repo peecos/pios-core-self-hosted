@@ -24,3 +24,6 @@ Code and styling: Apache-2.0. Original explanatory copy: CC BY 4.0,
 Valto Loikkanen / peecos, prepared with AI assistance. Fonts carry their own
 bundled SIL Open Font Licenses; font-sources.json records their provenance.
 Names/logos retain the repository's existing trademark terms.
+
+The build publishes the site-specific notice and full Apache text, with linked
+CC BY terms, font licenses and repository trademark terms at site-licenses.html.

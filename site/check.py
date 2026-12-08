@@ -31,5 +31,15 @@ if p['master']:
  assert (O/'master.html').read_bytes()==(R/p['master']).read_bytes(),'Canonical master changed in projection'
  m=Page();m.feed((O/'master.html').read_text());legacy=(O/'product-assets/legacy-fragments.js').read_text()
  for ident in m.ids:assert json.dumps(ident) in legacy,'Missing legacy anchor: '+ident
+assert (O/'product-assets/LICENSE-APACHE-2.0.txt').read_bytes()==(R/'site/LICENSE').read_bytes()
+assert (O/'product-assets/SITE-NOTICE.md').read_bytes()==(R/'site/NOTICE.md').read_bytes()
+licenses=Page();licenses.feed((O/'site-licenses.html').read_text())
+for link in licenses.links+licenses.assets:
+ u=urlsplit(link)
+ if not u.scheme and not u.netloc:assert (O/unquote(u.path)).is_file(),link
+assert 'site-licenses.html' in a.links
+assert 'https://creativecommons.org/licenses/by/4.0/legalcode.en' in licenses.links
+for font in ['fraunces','inter','jetbrainsmono']:
+ assert (O/('product-assets/'+font+'-OFL.txt')).read_bytes()==(R/('site/assets/'+font+'-OFL.txt')).read_bytes()
 r=json.loads((O/'publication.json').read_text());assert r['landing_sha256']==hashlib.sha256((O/'index.html').read_bytes()).hexdigest()
 print('PASS: artifact, source fidelity, local links, self-hosted assets and legacy anchors — '+p['repo'])
