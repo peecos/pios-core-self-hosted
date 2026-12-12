@@ -24,10 +24,13 @@ or adopt a roster of persistent agents, transfer a pre-existing agent relationsh
 or enable model loops. Keep the setup executor and its current mandate distinct
 from persistent identities and later runtime assignments.
 
-Use the [PIOS persistent-agent guidance](https://github.com/peecos/pios/blob/0faffaba4e077b345d33456b0d3efc14c9cb36eb/docs/persistent-agent-profile-v0.1.md)
-when profiles are selected through actual need. Its schema is an optional draft
-reference, not a new Core compatibility requirement. Existing work and attribution
-retain their identity across handoff; naming or provisioning alone grants no access.
+Use the [portable Pal guidance](https://github.com/peecos/pios/blob/ab251934fc96354c316f8277132412cebd03ae5a/docs/pal-v0.1.md) for a selected enduring human-facing
+identity. Technical agents can operate without Pal profiles. Keep one authoritative
+definition, explicitly loaded context, persistent conversation bindings and concurrent
+scoped assignments. Preserve earlier identity/session/operation values through a
+versioned compatibility view. PAL is optional and independent of Core; neither a
+definition nor hosting grants Core access, changes infrastructure ownership or
+transfers confidential context. Existing source authority and native handoff apply.
 
 An independently useful agent computer has its own
 [Agent VM Starter source](https://github.com/peecos/agent-vm-starter).
